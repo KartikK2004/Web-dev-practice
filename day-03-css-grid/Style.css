@@ -1,0 +1,73 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    padding: 2rem;
+}
+
+/* --- Photo Gallery Grid --- */
+
+.Gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    margin-bottom: 3rem;
+}
+
+.photo {
+    background: #4a90e2;
+    color: white;
+    font-size: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 120px;
+    border-radius: 8px;
+}
+
+/* --- Page Layout using Grid Template Areas --- */
+.page-layout {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    grid-template-rows: 80px 1fr 60px;
+    grid-template-areas:
+        "header header"
+        "sidebar main"
+        "footer footer";
+    gap: 10px;
+    height: 400px;
+}
+
+.area-header {
+    grid-area: header;
+    background: #222;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding-left: 1rem;
+}
+
+.area-sidebar {
+    grid-area: sidebar;
+    background: #ccc;
+    padding: 1rem;
+}
+
+.area-main {
+    grid-area: main;
+    background: #f0f0f0;
+    padding: 1rem;
+}
+
+.area-footer {
+    grid-area: footer;
+    background: #222;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding-left: 1rem;
+}
